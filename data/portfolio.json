@@ -1,9 +1,39 @@
 {
   "version": 1,
-  "initialCapital": 100000,
+  "initialCapital": 1000000,
   "currency": "CNY",
   "createdAt": "2026-12-23",
-  "updatedAt": "2026-12-23T18:40:00+08:00",
+  "updatedAt": "2026-12-23T18:25:00+08:00",
   "trades": [],
-  "reviews": []
+  "reviews": [],
+  "pendingOrders": [
+    {
+      "id": "p-20261223-01",
+      "placedAt": "2026-12-23T18:25:00+08:00",
+      "validDate": "2026-12-24",
+      "code": "603650",
+      "name": "彤程新材",
+      "side": "buy",
+      "price": 48.0,
+      "qty": 6200,
+      "amount": 297600,
+      "stopLoss": 45.9,
+      "target": 53.0,
+      "reason": "光刻胶主线龙头，今日放量突破46-48平台（成交18.18亿/换手5.93%），48元附近低吸；跌破45.9止损"
+    },
+    {
+      "id": "p-20261223-02",
+      "placedAt": "2026-12-23T18:25:00+08:00",
+      "validDate": "2026-12-24",
+      "code": "600895",
+      "name": "张江高科",
+      "side": "buy",
+      "price": 28.3,
+      "qty": 7000,
+      "amount": 198100,
+      "stopLoss": 27.2,
+      "target": 32.0,
+      "reason": "光刻机主线中位置最低的品种，回踩5日线28.2附近低吸；跌破27.2止损"
+    }
+  ]
 }
