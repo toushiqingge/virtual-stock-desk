@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "initialCapital": 100000,
+  "currency": "CNY",
+  "createdAt": "2026-12-23",
+  "updatedAt": "2026-12-23T18:30:00+08:00",
+  "trades": [],
+  "reviews": []
+}
